@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INS205 - Nanshap Jacob Gideon</title>
+
+    <style>
+        /* -------------------------------------------------------
+           General reset and base styles
+           Removes default browser margin/padding and sets a clean
+           font and background for the whole page.
+        ------------------------------------------------------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, 'Times New Roman', serif;
+            background-color: #f5f4f0;
+            color: #2c2c2c;
+            line-height: 1.8;
+        }
+
+        /* -------------------------------------------------------
+           Page header — contains the main h1 heading.
+           A deep navy background with centered white text makes
+           the heading visually distinct from the rest of the page.
+        ------------------------------------------------------- */
+        header {
+            background-color: #1a2e4a;
+            padding: 60px 20px 40px;
+            text-align: center;
+        }
+
+        /* The h1 is centered via text-align on the parent header.
+           Large size, letter-spacing, and color make it stand out. */
+        header h1 {
+            font-size: 2.6rem;
+            color: #ffffff;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        /* A short subtitle under the main heading */
+        header p.subtitle {
+            margin-top: 10px;
+            color: #a8c0d6;
+            font-size: 1rem;
+            font-style: italic;
+        }
+
+        /* -------------------------------------------------------
+           Main content wrapper — keeps everything readable by
+           limiting the max width and centering it on the page.
+        ------------------------------------------------------- */
+        main {
+            max-width: 820px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        /* -------------------------------------------------------
+           Section styling — each <section> gets a white card look
+           with a left border accent and a soft shadow to lift it
+           off the background.
+        ------------------------------------------------------- */
+        section {
+            background-color: #ffffff;
+            border-left: 5px solid #1a2e4a;
+            border-radius: 4px;
+            padding: 35px 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+        }
+
+        /* Section headings — h2 styled with the navy color and
+           a bottom border to visually separate it from the body text */
+        section h2 {
+            font-size: 1.4rem;
+            color: #1a2e4a;
+            margin-bottom: 18px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #dde3ea;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Standard paragraph text inside sections */
+        section p {
+            font-size: 1rem;
+            margin-bottom: 12px;
+            color: #3a3a3a;
+        }
+
+        /* Labels like "Name:", "Department:" are made bold
+           so the key info is easy to scan */
+        section p span.label {
+            font-weight: bold;
+            color: #1a2e4a;
+        }
+
+        /* -------------------------------------------------------
+           Contact section button — the Send Email button.
+           Base styles are set here; the JS script will override
+           the background-color with a matric-derived hue.
+        ------------------------------------------------------- */
+        .contact-btn {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 12px 30px;
+            background-color: #1a2e4a; /* fallback color before JS runs */
+            color: #ffffff;
+            text-decoration: none;
+            font-family: Georgia, serif;
+            font-size: 1rem;
+            border-radius: 3px;
+            letter-spacing: 0.5px;
+            transition: opacity 0.2s ease;
+        }
+
+        /* Slight fade on hover gives the button a polished feel */
+        .contact-btn:hover {
+            opacity: 0.85;
+        }
+
+        /* -------------------------------------------------------
+           Page footer — simple centered footer with a small note.
+        ------------------------------------------------------- */
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.85rem;
+            color: #888;
+            border-top: 1px solid #ddd;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- -------------------------------------------------------
+         Page Header
+         The main h1 heading, centered using text-align on the
+         header element. It uses uppercase + letter-spacing to
+         look distinct from body text.
+    ------------------------------------------------------- -->
+    <header>
+        <h1>Nanshap Jacob Gideon</h1>
+        <p class="subtitle">INS205 — Static Web Page Assessment</p>
+    </header>
+
+    <main>
+
+        <!-- -------------------------------------------------------
+             Section 1: About Me
+             Introduces the student with key academic details.
+             Task 2 requires full name, department, matric, and level.
+        ------------------------------------------------------- -->
+        <section>
+            <h2>About Me</h2>
+            <p><span class="label">Full Name:</span> Nanshap Jacob Gideon</p>
+            <p><span class="label">Department:</span> Computer Science</p>
+            <p><span class="label">Matriculation Number:</span> UJ/2024/NS/0033</p>
+            <p><span class="label">Level:</span> 200 Level</p>
+            <p>
+                I am a 200 Level Computer Science student at the University of Jos. I have a strong interest
+                in software development, web technologies, and problem solving. This page was built as part of
+                my INS205 coursework to demonstrate my understanding of HTML and CSS fundamentals.
+            </p>
+            <p>
+                Outside of academics, I enjoy exploring new technologies, reading about systems architecture,
+                and working on personal coding projects that help me apply what I learn in class.
+            </p>
+        </section>
+
+        <!-- -------------------------------------------------------
+             Section 2: About This Page
+             Explains the purpose of the page and the course it relates to.
+             Task 2 requires a section describing what the page is about.
+        ------------------------------------------------------- -->
+        <section>
+            <h2>About This Page</h2>
+            <p>
+                This is a static web page built using <strong>HTML5 and CSS3 only</strong> — no external
+                frameworks, no JavaScript libraries, and no CSS preprocessors. Every style you see
+                was written by hand inside the <code>&lt;style&gt;</code> tag in the document's head.
+            </p>
+            <p>
+                The page was created as the assessment submission for <strong>INS205</strong>, a course
+                that introduces students to information and web technologies. The goal of this assessment
+                is to demonstrate the ability to structure a valid HTML document, apply meaningful CSS
+                styling, and follow a technical specification accurately.
+            </p>
+            <p>
+                The design keeps things clean and readable — a serif font for warmth, a navy accent color
+                for structure, and a card-based layout to separate each section clearly.
+            </p>
+        </section>
+
+        <!-- -------------------------------------------------------
+             Section 3: Contact
+             Task 2 requires a working mailto: button with the text
+             "Send Email" that opens the user's email client addressed
+             to the student's university email.
+             The button ID is "send-btn" because the JS script below
+             targets it by that exact ID to apply the matric color.
+        ------------------------------------------------------- -->
+        <section>
+            <h2>Contact</h2>
+            <p>
+                Have a question or want to get in touch? You can reach me directly via my university
+                email address. Click the button below and it will open your email client ready to send.
+            </p>
+            <p><span class="label">Email:</span> 2024ns0033@unijos.edu.ng</p>
+
+            <!-- mailto: link styled as a button. The href opens the default
+                 mail app with the To field pre-filled with my university email -->
+            <a href="mailto:2024ns0033@unijos.edu.ng" class="contact-btn" id="send-btn">Send Email</a>
+        </section>
+
+    </main>
+
+    <!-- Simple footer -->
+    <footer>
+        <p>INS205 Assessment &mdash; Nanshap Jacob Gideon &mdash; UJ/2024/NS/0033 &mdash; University of Jos</p>
+    </footer>
+
+
+    <!-- -------------------------------------------------------
+         Task 3: Matric-number → button colour script.
+         Placed just before the closing </body> tag as instructed.
+         Only the matric value has been changed. Everything else
+         is exactly as provided in the assessment brief.
+    ------------------------------------------------------- -->
+    <script>
+        /* -------------------------------------------------------
+           Matric-number → button colour
+           Replace the matric value below with your own number.
+           ------------------------------------------------------- */
+        const matric = "UJ/2024/NS/0033"; // <-- CHANGE THIS TO YOUR MAT. NO.
+
+	/* CHANGE NOTHING BEYOND THIS POINT - CHANGE NOTHING BEYOND THIS POINT */ 
+
+        function hashString(str) {
+            let hash = 0;
+            for (let i = 0; i < str.length; i++) {
+                hash = (hash * 31 + str.charCodeAt(i)) >>> 0;
+            }
+            return hash;
+        }
+
+        // Normalise input
+        const normalised = matric.trim().toUpperCase();
+
+        // Map the hash to a hue value between 0 and 359 degrees
+        const hue = hashString(normalised) % 360;
+
+        // Build an HSL colour: fixed saturation & lightness, varying hue
+        const buttonColour = `hsl(${hue}, 65%, 45%)`;
+
+        // Apply the colour to the Send Email button
+        document.getElementById("send-btn").style.background = buttonColour;
+    </script>
+
+</body>
+
+</html>
